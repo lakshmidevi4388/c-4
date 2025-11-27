@@ -1,2 +1,13 @@
-# c-4
+# c-4#include<stdio.h>
+int main(){
+    int num;
+    printf("enter a number:");
+    scanf("%d",  num);
+    if(num%2==0){
+        printf("%dis even number",num);
+    }else{
+        printf("%d is odd number",num);
+    }
+    return 0;
+}
 marks memo
